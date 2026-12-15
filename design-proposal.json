@@ -1,0 +1,68 @@
+{
+  "site": "ramayanasuiteskuta",
+  "industry": "hotel",
+  "style": {
+    "primary": "#92 Mid-Century Modern",
+    "supporting": [
+      "#60 Typography-First"
+    ],
+    "layout": [
+      "#66 One-Page Scrolling",
+      "#62 Asymmetric Grid"
+    ],
+    "interaction": [
+      "#73 Morphing UI",
+      "#71 Micro-interaction-Driven UI",
+      "#16 3D / Spatial UI"
+    ]
+  },
+  "fonts": [
+    "EssonnesDisplay",
+    "Noto Serif"
+  ],
+  "palette": [
+    "#1b355e",
+    "#eba65d",
+    "#132744",
+    "#faf6ef"
+  ],
+  "hero": "navy type column with a line-masked title (gold accent word), count-up stat row and pill booking card, beside a photo whose top-left corner is a quarter circle; each new photo spreads out as a circle from the gold sun disc tucked in that corner",
+  "sections": [
+    "asymmetric hero: type column + quarter-circle photo with gold sun disc",
+    "room index: ruled two-column name list driving a quarter-corner photo",
+    "dining accordion on navy-deep: four photo columns, the chosen one widens and its corner morphs round",
+    "experiences on gold: title column beside a 3x2 week board of circular photos",
+    "moments: curved 3D photo strip that drifts, pauses on hover and can be dragged",
+    "facilities: giant inline words separated by gold dots above a triptych with rounded outer corners",
+    "meetings on navy: wide ballroom band above gold capacity numerals",
+    "offers on sand: photo, featured offer with a gold code disc, ruled partner perk list",
+    "contact: rounded-corner map beside address and pill actions; slim footer"
+  ],
+  "motifs": [
+    "quarter-circle photo corners that morph on hover",
+    "gold sun disc",
+    "circular photo medallions",
+    "gold dot separators",
+    "pill buttons",
+    "gold accent word in headings",
+    "photos unveil as a circle from their rounded corner",
+    "count-up numerals"
+  ],
+  "components": [
+    "RoomIndex",
+    "DiningAccordion",
+    "WeekBoard",
+    "FacilityWords",
+    "CapacityNumerals",
+    "PerkList",
+    "LineTitle",
+    "ScrollSpyNav",
+    "SunDisc",
+    "MomentsStrip",
+    "CountUp (data-count)",
+    "CornerUnveil (data-unveil)"
+  ],
+  "header": "sticky navy-deep bar, logo left, anchor menu with scroll-spy gold dot, gold pill Book now",
+  "footer": "one slim navy band: logo, anchor links, socials, copyright",
+  "inspiration": "team sites (yoganewvision, indrayoga curved galleries; bhuwanaubud, whensoulsalign 3D photo decks; stat rows and two-tone headings across the set): adapted, not copied"
+}

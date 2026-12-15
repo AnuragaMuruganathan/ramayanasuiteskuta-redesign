@@ -1,0 +1,71 @@
+{
+  "site": "ramayanasuiteskuta",
+  "originalUrl": "https://www.ramayanasuiteskuta.com/",
+  "originalDomain": "ramayanasuiteskuta.com",
+  "siteType": "single-page",
+  "industry": "hotel",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "EssonnesDisplay",
+    "allowed": [
+      "EssonnesDisplay",
+      "Noto Serif"
+    ],
+    "maxFamilies": 2,
+    "note": "User correction 14 Dec 2026: only 2 font styles. EssonnesDisplay (logo) for headings, menus, buttons; Noto Serif (the original site's text font) for reading text. One weight each."
+  },
+  "colours": {
+    "brand": [
+      "#1b355e",
+      "#eba65d"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": true,
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#92 Mid-Century Modern",
+    "supporting": [
+      "#60 Typography-First"
+    ],
+    "layout": [
+      "#66 One-Page Scrolling",
+      "#62 Asymmetric Grid"
+    ],
+    "interaction": [
+      "#73 Morphing UI",
+      "#71 Micro-interaction-Driven UI"
+    ]
+  },
+  "notes": [
+    "User: spacing between elements max 5px where it reads as a gap; sections edge-to-edge.",
+    "User: no play/pause buttons, no slide numbers/counters.",
+    "User: each section fits one screen (or two per screen), no overlay/underlay.",
+    "User 14 Dec 2026: single-page site, design-focused, crisp copy, a new design (replaced the Art Deco arch multi-page version; old source archived in previous-multipage-src.tar.gz)."
+  ]
+}

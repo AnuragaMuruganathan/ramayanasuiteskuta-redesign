@@ -1,0 +1,647 @@
+{
+ "resort-entrance": {
+  "w": 1920,
+  "h": 1080,
+  "sm": false
+ },
+ "pool-garden": {
+  "w": 2000,
+  "h": 1333,
+  "sm": true
+ },
+ "lumbung-suite": {
+  "w": 2000,
+  "h": 1335,
+  "sm": false
+ },
+ "lounge-garden": {
+  "w": 2000,
+  "h": 1333,
+  "sm": true
+ },
+ "pool-deck": {
+  "w": 2000,
+  "h": 1335,
+  "sm": false
+ },
+ "pool-aerial": {
+  "w": 1224,
+  "h": 816,
+  "sm": false
+ },
+ "pool-loungers": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "pool-curve": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "fire-dance": {
+  "w": 2000,
+  "h": 1334,
+  "sm": false
+ },
+ "gamelan": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "bath-painting": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "balcony-tea": {
+  "w": 1400,
+  "h": 933,
+  "sm": true
+ },
+ "robe-window": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "bartender": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "suite-bedroom": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "singing-bowl": {
+  "w": 1400,
+  "h": 935,
+  "sm": false
+ },
+ "family-garden": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "couple-garden": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "family-bed": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "lumbung-night": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "feast-platter": {
+  "w": 1400,
+  "h": 935,
+  "sm": true
+ },
+ "buffet-fruit": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "grand-deluxe-1": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "grand-deluxe-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "grand-deluxe-3": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "family-room-1": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "family-room-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "family-room-3": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "family-deluxe-1": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "family-deluxe-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "family-deluxe-3": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "premier-suite-1": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "premier-suite-2": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "premier-suite-3": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "resort-suite-1": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "resort-suite-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "resort-suite-3": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "family-premier-1": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "family-premier-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "family-premier-3": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "honeymoon-suite-1": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "honeymoon-suite-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": true
+ },
+ "honeymoon-suite-3": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "honeymoon-suite-4": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "prestige-suite-1": {
+  "w": 2000,
+  "h": 1335,
+  "sm": true
+ },
+ "prestige-suite-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "prestige-suite-3": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "prestige-suite-4": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "prestige-suite-5": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "prestige-suite-6": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "royal-family-1": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "royal-family-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "royal-family-3": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "two-bedroom-1": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "two-bedroom-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "two-bedroom-3": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "two-bedroom-4": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "two-bedroom-5": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "two-bedroom-6": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "presidential-1": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "presidential-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "presidential-3": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "presidential-4": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "gabah-1": {
+  "w": 2000,
+  "h": 1334,
+  "sm": false
+ },
+ "gabah-2": {
+  "w": 1400,
+  "h": 2100,
+  "sm": false
+ },
+ "gabah-3": {
+  "w": 1400,
+  "h": 2100,
+  "sm": false
+ },
+ "gabah-4": {
+  "w": 1400,
+  "h": 934,
+  "sm": true
+ },
+ "gabah-5": {
+  "w": 1400,
+  "h": 2100,
+  "sm": false
+ },
+ "aldente-1": {
+  "w": 2000,
+  "h": 1333,
+  "sm": true
+ },
+ "aldente-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "aldente-3": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "aldente-4": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "kinthai-1": {
+  "w": 2000,
+  "h": 1333,
+  "sm": false
+ },
+ "kinthai-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "kinthai-3": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "kinthai-4": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "poolbar-1": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "poolbar-2": {
+  "w": 1400,
+  "h": 2100,
+  "sm": false
+ },
+ "poolbar-3": {
+  "w": 1400,
+  "h": 2100,
+  "sm": false
+ },
+ "poolbar-4": {
+  "w": 1400,
+  "h": 2100,
+  "sm": false
+ },
+ "meeting-classroom": {
+  "w": 2000,
+  "h": 1334,
+  "sm": false
+ },
+ "meeting-boardroom": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "meeting-stage": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "ballroom-1": {
+  "w": 1400,
+  "h": 935,
+  "sm": false
+ },
+ "ballroom-2": {
+  "w": 1400,
+  "h": 935,
+  "sm": false
+ },
+ "ballroom-4": {
+  "w": 1400,
+  "h": 935,
+  "sm": false
+ },
+ "dance-lesson": {
+  "w": 2000,
+  "h": 1334,
+  "sm": false
+ },
+ "dance-lesson-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "weaving": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "costume": {
+  "w": 1400,
+  "h": 934,
+  "sm": true
+ },
+ "canang": {
+  "w": 1400,
+  "h": 934,
+  "sm": true
+ },
+ "sate-lilit": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "jamu": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "offering": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "couple-pavilion": {
+  "w": 1400,
+  "h": 934,
+  "sm": true
+ },
+ "spa-tea": {
+  "w": 1400,
+  "h": 933,
+  "sm": true
+ },
+ "spa-reception": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "spa-massage": {
+  "w": 2000,
+  "h": 1334,
+  "sm": true
+ },
+ "spa-room": {
+  "w": 1400,
+  "h": 934,
+  "sm": true
+ },
+ "spa-suite": {
+  "w": 2000,
+  "h": 1333,
+  "sm": false
+ },
+ "spa-bath": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "cooking-spread": {
+  "w": 1400,
+  "h": 935,
+  "sm": false
+ },
+ "cooking-chefs": {
+  "w": 2000,
+  "h": 1335,
+  "sm": false
+ },
+ "cooking-class": {
+  "w": 1400,
+  "h": 935,
+  "sm": false
+ },
+ "suite-lounge-1": {
+  "w": 2000,
+  "h": 1333,
+  "sm": true
+ },
+ "suite-lounge-2": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "suite-lounge-3": {
+  "w": 1400,
+  "h": 935,
+  "sm": false
+ },
+ "business-1": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "business-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "business-3": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "gym-1": {
+  "w": 1400,
+  "h": 934,
+  "sm": false
+ },
+ "gym-2": {
+  "w": 1400,
+  "h": 935,
+  "sm": false
+ },
+ "gym-3": {
+  "w": 1400,
+  "h": 935,
+  "sm": false
+ },
+ "kids-1": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "kids-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "kids-3": {
+  "w": 1400,
+  "h": 935,
+  "sm": false
+ },
+ "laundry-1": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "laundry-2": {
+  "w": 1400,
+  "h": 933,
+  "sm": false
+ },
+ "laundry-3": {
+  "w": 1400,
+  "h": 929,
+  "sm": false
+ },
+ "offer-festive": {
+  "w": 1400,
+  "h": 934,
+  "sm": true
+ },
+ "offer-experience": {
+  "w": 1400,
+  "h": 933,
+  "sm": true
+ },
+ "offer-early-year": {
+  "w": 648,
+  "h": 432,
+  "sm": false
+ },
+ "offer-ferry": {
+  "w": 648,
+  "h": 432,
+  "sm": false
+ },
+ "offer-waterbom": {
+  "w": 648,
+  "h": 432,
+  "sm": false
+ },
+ "offer-safari": {
+  "w": 512,
+  "h": 341,
+  "sm": false
+ },
+ "offer-pepito": {
+  "w": 1400,
+  "h": 933,
+  "sm": true
+ },
+ "offer-bca": {
+  "w": 1400,
+  "h": 933,
+  "sm": true
+ },
+ "offer-atlas": {
+  "w": 950,
+  "h": 634,
+  "sm": true
+ },
+ "offer-kuta-stay": {
+  "w": 1400,
+  "h": 933,
+  "sm": true
+ }
+}
